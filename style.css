@@ -279,3 +279,97 @@
   margin-top: 2rem;
   text-align: center;
 }
+
+/* ================= TESTIMONIALS SECTION ================= */
+.testimonials-section {
+    background-color: #f5f5f7; /* Light Apple-style clean grey/blue tint */
+    padding: 80px 5%;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    text-align: center;
+}
+
+.testimonials-header {
+    margin-bottom: 50px;
+}
+
+.testimonials-header h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #1d1d1f;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+}
+
+.testimonials-header p {
+    font-size: 19px;
+    color: #6e6e73;
+    font-weight: 400;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.testimonial-card {
+    background-color: #ffffff;
+    border-radius: 20px; /* Matches your rounded product grid look */
+    padding: 36px 30px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.stars {
+    color: #0071e3; /* Matches your Explore/Discover blue buttons */
+    font-size: 18px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.quote {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1d1d1f;
+    margin-bottom: 28px;
+    font-weight: 400;
+}
+
+.reviewer-info {
+    border-top: 1px solid #e5e5e7;
+    padding-top: 16px;
+}
+
+.reviewer-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1d1d1f;
+    margin-bottom: 4px;
+}
+
+.watch-model {
+    font-size: 13px;
+    color: #86868b;
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials-header h2 {
+        font-size: 32px;
+    }
+}
